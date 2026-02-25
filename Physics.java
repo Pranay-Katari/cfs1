@@ -1,9 +1,3 @@
-import java.applet.*;
-import java.awt.*;
-import java.awt.event.*;
-import java.net.*;
-import java.io.*;
-
 public class Physics implements Runnable {
     public final double trackLimit = 4.8; // Track is available from -5.0 to 5.0
     long startTime;         // simulation start time (physical time)
